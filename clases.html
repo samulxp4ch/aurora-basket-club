@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clases y horarios — Aurora Basket Club</title>
+  <meta name="description" content="Categorías por año de nacimiento, horarios, sedes, tarifas sin letra pequeña y dos clases de cortesía. Encuentra tu grupo en Aurora Basket Club.">
+  <meta name="theme-color" content="#070a12">
+  <meta name="aurora-whatsapp" content="34600000000">
+  <meta property="og:title" content="Clases y horarios — Aurora Basket Club">
+  <meta property="og:description" content="Categorías por año de nacimiento, horarios, sedes, tarifas sin letra pequeña y dos clases de cortesía. Encuentra tu grupo en Aurora Basket Club.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <base href="./">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="page-classes">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Aurora Basket Club, inicio">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="24" fill="#ff5c1a"/>
+        <g fill="none" stroke="#070a12" stroke-width="2.2">
+          <circle cx="24" cy="24" r="21"/>
+          <path d="M3 24h42M24 3v42"/>
+          <path d="M24 3c-7 6-11 13-11 21s4 15 11 21"/>
+          <path d="M24 3c7 6 11 13 11 21s-4 15-11 21"/>
+        </g>
+      </svg>
+      <span class="brand-text"><strong>AURORA</strong><small>BASKET CLUB</small></span>
+    </a>
+
+    <nav class="site-nav" id="site-nav" aria-label="Navegación principal">
+      <a href="clases.html">Clases y horarios</a>
+      <a href="club.html">El club</a>
+      <a href="entrenadores.html">Entrenadores</a>
+      <a href="noticias.html">Noticias</a>
+      <a href="contacto.html">Contacto</a>
+      <a class="nav-cta-mobile" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa." target="_blank" rel="noopener">Agendar clase <span aria-hidden="true">↗</span></a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--primary btn--sm header-cta" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa." target="_blank" rel="noopener">
+        Agendar clase <span class="btn-arrow" aria-hidden="true">↗</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <main id="contenido" tabindex="-1">
+  <!-- ============ CABECERA ============ -->
+  <header class="page-head">
+    <svg class="page-head-court" viewBox="0 0 1440 520" fill="none" aria-hidden="true">
+      <g stroke="#f5efe4" stroke-width="1.2">
+        <rect x="820" y="40" width="620" height="440"/>
+        <path d="M1130 40v440"/>
+        <circle cx="1130" cy="260" r="72"/>
+        <path d="M820 170h130v180H820M1440 170h-130v180h130"/>
+        <path d="M820 260h130M1440 260h-130"/>
+        <path d="M950 202a58 58 0 0 1 0 116M1310 202a58 58 0 0 0 0 116"/>
+      </g>
+    </svg>
+    <span class="page-num" aria-hidden="true">02</span>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Migas de pan"><a href="index.html">Inicio</a><span>/</span><span>Clases y horarios</span></nav>
+      <h1>UN PROCESO<span class="outline">CON ETAPAS</span><span class="accent">CLARAS.</span></h1>
+      <p>Categorías por año de nacimiento, horarios, sedes y tarifas sin letra pequeña. Encuentra el grupo que le toca y reserva dos clases de cortesía.</p>
+      <div class="page-head-meta">
+        <span>9 categorías</span>
+        <span>Desde los 4 años</span>
+        <span>3 sedes en Valdemar</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ BUSCADOR ============ -->
+  <section class="finder" id="buscador" aria-labelledby="finder-title">
+    <div class="container finder-grid">
+      <div data-reveal>
+        <p class="section-label"><span>01</span> Buscador</p>
+        <h2 id="finder-title">¿EN QUÉ AÑO<br>NACISTE?</h2>
+        <p>La categoría se asigna por año de nacimiento, no por la edad cumplida. Selecciona el año y te decimos el grupo, el horario y la sede.</p>
+      </div>
+      <div data-reveal>
+        <form class="finder-form" data-finder>
+          <div class="finder-field">
+            <label for="birth-year">Año de nacimiento</label>
+            <select id="birth-year" name="birth-year">
+              <option value="">Selecciona un año</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+              <option value="2020">2020</option>
+              <option value="2019">2019</option>
+              <option value="2018">2018</option>
+              <option value="2017">2017</option>
+              <option value="2016">2016</option>
+              <option value="2015">2015</option>
+              <option value="2014">2014</option>
+              <option value="2013">2013</option>
+              <option value="2012">2012</option>
+              <option value="2011">2011</option>
+              <option value="2010">2010</option>
+              <option value="2009">2009</option>
+              <option value="2008">2008</option>
+              <option value="2007">2007</option>
+              <option value="2006">2006</option>
+              <option value="2005">2005</option>
+              <option value="2004">2004 o antes</option>
+            </select>
+          </div>
+          <button class="btn btn--dark" type="submit">Ver mi categoría <span class="btn-arrow" aria-hidden="true">↗</span></button>
+        </form>
+        <div class="finder-result" id="finder-result" role="status" aria-live="polite">Selecciona un año para ver tu categoría y horario.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CATEGORÍAS Y HORARIOS ============ -->
+  <section class="section section--cream" id="categorias" aria-labelledby="categories-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="section-label"><span>02</span> Categorías y horarios</p>
+        <h2 id="categories-title">CADA EDAD TIENE<br><span class="accent">SU CANCHA.</span></h2>
+        <p>Nueve grupos, una misma idea: que cada jugador tenga el reto que le corresponde. Elige una categoría para ver horarios, sede y etapa.</p>
+      </div>
+      
+      <div class="category-tabs" data-category-tabs>
+        <div class="tab-list" role="tablist" aria-label="Categorías del club">
+          <button class="tab-button is-active" id="tab-baby" role="tab" aria-selected="true" aria-controls="categoria-baby" tabindex="0">
+            <span>Baby Basket</span><small>4–5 años</small>
+          </button>
+          <button class="tab-button" id="tab-benjamines" role="tab" aria-selected="false" aria-controls="categoria-benjamines" tabindex="-1">
+            <span>Benjamines</span><small>6–7 años</small>
+          </button>
+          <button class="tab-button" id="tab-alevines" role="tab" aria-selected="false" aria-controls="categoria-alevines" tabindex="-1">
+            <span>Alevines</span><small>8–9 años</small>
+          </button>
+          <button class="tab-button" id="tab-infantiles" role="tab" aria-selected="false" aria-controls="categoria-infantiles" tabindex="-1">
+            <span>Infantiles</span><small>10–11 años</small>
+          </button>
+          <button class="tab-button" id="tab-cadetes" role="tab" aria-selected="false" aria-controls="categoria-cadetes" tabindex="-1">
+            <span>Cadetes</span><small>12–13 años</small>
+          </button>
+          <button class="tab-button" id="tab-juniors" role="tab" aria-selected="false" aria-controls="categoria-juniors" tabindex="-1">
+            <span>Juniors</span><small>14–15 años</small>
+          </button>
+          <button class="tab-button" id="tab-sub18" role="tab" aria-selected="false" aria-controls="categoria-sub18" tabindex="-1">
+            <span>Sub-18</span><small>16–17 años</small>
+          </button>
+          <button class="tab-button" id="tab-sub21" role="tab" aria-selected="false" aria-controls="categoria-sub21" tabindex="-1">
+            <span>Sub-21</span><small>18–21 años</small>
+          </button>
+          <button class="tab-button" id="tab-mayores" role="tab" aria-selected="false" aria-controls="categoria-mayores" tabindex="-1">
+            <span>Mayores</span><small>22+ años</small>
+          </button>
+        </div>
+        <div class="tab-panels">
+          <section class="tab-panel is-active" id="categoria-baby" role="tabpanel" aria-labelledby="tab-baby" tabindex="0">
+            <p class="tab-stage">Primer contacto</p>
+            <h3>Baby Basket</h3>
+            <p class="tab-desc">Psicomotricidad, juego y primer contacto con el balón. Grupos pequeños y mucha atención.</p>
+            <div class="tab-meta">
+              <span>4–5 años</span>
+              <span>Nacidos en 2021–2022</span>
+              <span>1 sesión/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Sábado</span>
+          <span class="schedule-time">10:00–11:00</span>
+          <span class="schedule-venue">Pabellón Aurora · media pista</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Baby%20Basket%20(4%E2%80%935%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Baby Basket <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-benjamines" role="tabpanel" aria-labelledby="tab-benjamines" tabindex="0" hidden>
+            <p class="tab-stage">Iniciación</p>
+            <h3>Benjamines</h3>
+            <p class="tab-desc">Fundamentos básicos, juego reducido y autonomía. El objetivo es que se diviertan jugando.</p>
+            <div class="tab-meta">
+              <span>6–7 años</span>
+              <span>Nacidos en 2019–2020</span>
+              <span>2 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Martes y jueves</span>
+          <span class="schedule-time">17:30–18:45</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Sábado</span>
+          <span class="schedule-time">10:00–11:30</span>
+          <span class="schedule-venue">Cancha Norte · Parque de la Estación</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Benjamines%20(6%E2%80%937%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Benjamines <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-alevines" role="tabpanel" aria-labelledby="tab-alevines" tabindex="0" hidden>
+            <p class="tab-stage">Aprender a entrenar</p>
+            <h3>Alevines</h3>
+            <p class="tab-desc">Técnica individual, lectura del juego y primeras competiciones. Empieza la etapa de equipo.</p>
+            <div class="tab-meta">
+              <span>8–9 años</span>
+              <span>Nacidos en 2017–2018</span>
+              <span>2–3 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Lunes y miércoles</span>
+          <span class="schedule-time">17:30–19:00</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Sábado</span>
+          <span class="schedule-time">11:30–13:00</span>
+          <span class="schedule-venue">Cancha Norte · Parque de la Estación</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Alevines%20(8%E2%80%939%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Alevines <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-infantiles" role="tabpanel" aria-labelledby="tab-infantiles" tabindex="0" hidden>
+            <p class="tab-stage">Aprender a jugar</p>
+            <h3>Infantiles</h3>
+            <p class="tab-desc">Fundamentos avanzados, táctica básica y hábitos de entrenamiento. Se juega para aprender.</p>
+            <div class="tab-meta">
+              <span>10–11 años</span>
+              <span>Nacidos en 2015–2016</span>
+              <span>3 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Martes y jueves</span>
+          <span class="schedule-time">18:00–19:30</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Sábado</span>
+          <span class="schedule-time">09:00–10:30</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Infantiles%20(10%E2%80%9311%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Infantiles <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-cadetes" role="tabpanel" aria-labelledby="tab-cadetes" tabindex="0" hidden>
+            <p class="tab-stage">Entrenar para competir</p>
+            <h3>Cadetes</h3>
+            <p class="tab-desc">Más exigencia, más ritmo y más lectura. Competición federada y desarrollo individual.</p>
+            <div class="tab-meta">
+              <span>12–13 años</span>
+              <span>Nacidos en 2013–2014</span>
+              <span>3 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Lunes, miércoles y viernes</span>
+          <span class="schedule-time">19:00–20:30</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Sábado</span>
+          <span class="schedule-time">10:30–12:00</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Cadetes%20(12%E2%80%9313%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Cadetes <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-juniors" role="tabpanel" aria-labelledby="tab-juniors" tabindex="0" hidden>
+            <p class="tab-stage">Competir</p>
+            <h3>Juniors</h3>
+            <p class="tab-desc">Preparación física, táctica colectiva y responsabilidad en cancha. La categoría del salto.</p>
+            <div class="tab-meta">
+              <span>14–15 años</span>
+              <span>Nacidos en 2011–2012</span>
+              <span>3 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Martes, jueves y viernes</span>
+          <span class="schedule-time">19:30–21:00</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Sábado</span>
+          <span class="schedule-time">12:00–13:30</span>
+          <span class="schedule-venue">Cancha Sur · Colegio Valdemar</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Juniors%20(14%E2%80%9315%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Juniors <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-sub18" role="tabpanel" aria-labelledby="tab-sub18" tabindex="0" hidden>
+            <p class="tab-stage">Rendimiento</p>
+            <h3>Sub-18</h3>
+            <p class="tab-desc">Alto ritmo de entrenamiento, competencia y preparación para el salto al senior.</p>
+            <div class="tab-meta">
+              <span>16–17 años</span>
+              <span>Nacidos en 2009–2010</span>
+              <span>3 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Lunes, miércoles y viernes</span>
+          <span class="schedule-time">20:30–22:00</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Domingo</span>
+          <span class="schedule-time">10:00–11:30</span>
+          <span class="schedule-venue">Cancha Sur · Colegio Valdemar</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Sub-18%20(16%E2%80%9317%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Sub-18 <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-sub21" role="tabpanel" aria-labelledby="tab-sub21" tabindex="0" hidden>
+            <p class="tab-stage">Transición</p>
+            <h3>Sub-21</h3>
+            <p class="tab-desc">Puente entre la cantera y el primer equipo. Técnica, físico y toma de decisiones.</p>
+            <div class="tab-meta">
+              <span>18–21 años</span>
+              <span>Nacidos en 2005–2008</span>
+              <span>3 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Martes y jueves</span>
+          <span class="schedule-time">20:30–22:00</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Sábado</span>
+          <span class="schedule-time">18:00–19:30</span>
+          <span class="schedule-venue">Cancha Sur · Colegio Valdemar</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Sub-21%20(18%E2%80%9321%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Sub-21 <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+          <section class="tab-panel" id="categoria-mayores" role="tabpanel" aria-labelledby="tab-mayores" tabindex="0" hidden>
+            <p class="tab-stage">Baloncesto para la vida</p>
+            <h3>Mayores</h3>
+            <p class="tab-desc">Seguir jugando, cuidarse y compartir. Competir sin perder la esencia del juego.</p>
+            <div class="tab-meta">
+              <span>22+ años</span>
+              <span>Nacidos en 2004 o antes</span>
+              <span>2 sesiones/semana</span>
+            </div>
+            <div class="schedule-list">
+        <div class="schedule-row">
+          <span class="schedule-day">Lunes y miércoles</span>
+          <span class="schedule-time">21:00–22:30</span>
+          <span class="schedule-venue">Pabellón Aurora</span>
+        </div>
+        <div class="schedule-row">
+          <span class="schedule-day">Viernes alternos</span>
+          <span class="schedule-time">21:00–22:30</span>
+          <span class="schedule-venue">Cancha Sur · Colegio Valdemar</span>
+        </div>
+            </div>
+            <a class="btn btn--primary" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa%20para%20la%20categor%C3%ADa%20Mayores%20(22%2B%20a%C3%B1os)." target="_blank" rel="noopener">Agendar cortesía en Mayores <span class="btn-arrow" aria-hidden="true">↗</span></a>
+          </section>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CÓMO ES UNA SESIÓN ============ -->
+  <section class="section section--alt" aria-labelledby="session-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="section-label"><span>03</span> Una sesión</p>
+        <h2 id="session-title">ASÍ SE ENTRENA<br><span class="accent">EN AURORA.</span></h2>
+        <p>No hay dos sesiones iguales, pero todas siguen una estructura. La rutina da seguridad; la variación mantiene el hambre.</p>
+      </div>
+      <div class="session-flow" data-reveal>
+        <div class="session-step">
+          <span>01</span>
+          <h3>Llegada y charla</h3>
+          <p>Diez minutos antes. Nos saludamos, revisamos el objetivo del día y empezamos juntos.</p>
+        </div>
+        <div class="session-step">
+          <span>02</span>
+          <h3>Calentamiento</h3>
+          <p>Movilidad, coordinación y balón. Activamos el cuerpo y la cabeza.</p>
+        </div>
+        <div class="session-step">
+          <span>03</span>
+          <h3>Entrenamiento</h3>
+          <p>Técnica, táctica y juego. Mucha repetición, feedback corto y decisiones reales.</p>
+        </div>
+        <div class="session-step">
+          <span>04</span>
+          <h3>Vuelta a la calma</h3>
+          <p>Estiramientos, balance del día y una pregunta para casa. Nos despedimos hasta la próxima.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TARIFAS ============ -->
+  <section class="section section--cream" id="tarifas" aria-labelledby="prices-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="section-label"><span>04</span> Tarifas</p>
+        <h2 id="prices-title">TARIFAS SIN<br><span class="accent">SORPRESAS.</span></h2>
+        <p>Una inscripción única, una cuota mensual y descuentos claros. Si tienes dudas, pregúntanos antes de pagar.</p>
+      </div>
+      
+      <div class="table-wrap">
+        <table class="price-table">
+          <thead>
+            <tr>
+              <th scope="col">Grupo</th>
+              <th scope="col">Sesiones</th>
+              <th scope="col" class="is-highlight">Pronto pago</th>
+              <th scope="col">Tarifa plena</th>
+              <th scope="col">Otras opciones</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><span class="price-group">Baby Basket</span><small>Inscripción 60 €</small></th>
+              <td data-label="Sesiones">1 sesión/semana</td>
+              <td class="is-highlight" data-label="Pronto pago"><strong>32 €</strong><small>/mes</small></td>
+              <td data-label="Tarifa plena"><strong>36 €</strong><small>/mes</small></td>
+              <td data-label="Otras opciones"><span class="price-option">—</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="price-group">Benjamines</span><small>Inscripción 60 €</small></th>
+              <td data-label="Sesiones">2 sesiones/semana</td>
+              <td class="is-highlight" data-label="Pronto pago"><strong>45 €</strong><small>/mes</small></td>
+              <td data-label="Tarifa plena"><strong>50 €</strong><small>/mes</small></td>
+              <td data-label="Otras opciones"><span class="price-option">1 día/semana · 38 €</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="price-group">Alevines a Juniors</span><small>Inscripción 60 €</small></th>
+              <td data-label="Sesiones">3 sesiones/semana</td>
+              <td class="is-highlight" data-label="Pronto pago"><strong>58 €</strong><small>/mes</small></td>
+              <td data-label="Tarifa plena"><strong>64 €</strong><small>/mes</small></td>
+              <td data-label="Otras opciones"><span class="price-option">2 sesiones/semana · 50 €</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="price-group">Sub-18 y Sub-21</span><small>Inscripción 60 €</small></th>
+              <td data-label="Sesiones">3 sesiones/semana</td>
+              <td class="is-highlight" data-label="Pronto pago"><strong>62 €</strong><small>/mes</small></td>
+              <td data-label="Tarifa plena"><strong>68 €</strong><small>/mes</small></td>
+              <td data-label="Otras opciones"><span class="price-option">2 sesiones/semana · 54 €</span></td>
+            </tr>
+            <tr>
+              <th scope="row"><span class="price-group">Mayores</span><small>Inscripción 40 €</small></th>
+              <td data-label="Sesiones">2 sesiones/semana</td>
+              <td class="is-highlight" data-label="Pronto pago"><strong>48 €</strong><small>/mes</small></td>
+              <td data-label="Tarifa plena"><strong>54 €</strong><small>/mes</small></td>
+              <td data-label="Otras opciones"><span class="price-option">1 sesión/semana · 38 €</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Inscripción única: 60 € de Baby Basket a Sub-21 (incluye camiseta oficial) · 40 € Mayores. La cuota mensual no incluye desplazamientos ni material personal.</p>
+
+      <script type="application/json" id="pricing-data">[{"id":"baby","name":"Baby Basket","sessions":"1 sesión/semana","inscription":60,"pronto":32,"plena":36,"options":[]},{"id":"benjamines","name":"Benjamines","sessions":"2 sesiones/semana","inscription":60,"pronto":45,"plena":50,"options":[{"label":"1 día/semana","price":38}]},{"id":"formacion","name":"Alevines a Juniors","sessions":"3 sesiones/semana","inscription":60,"pronto":58,"plena":64,"options":[{"label":"2 sesiones/semana","price":50}]},{"id":"sub18sub21","name":"Sub-18 y Sub-21","sessions":"3 sesiones/semana","inscription":60,"pronto":62,"plena":68,"options":[{"label":"2 sesiones/semana","price":54}]},{"id":"mayores","name":"Mayores","sessions":"2 sesiones/semana","inscription":40,"pronto":48,"plena":54,"options":[{"label":"1 sesión/semana","price":38}]}]</script>
+      <div class="price-calc" data-calculator aria-labelledby="calc-title" data-reveal>
+        <div class="calc-controls">
+          <p class="section-label" style="margin-bottom: 0;"><span>05</span> Simulador</p>
+          <h3 id="calc-title" style="font-family: var(--font-display); font-size: 30px; font-weight: 400; text-transform: uppercase; line-height: 1;">Calcula tu mensualidad</h3>
+          <div class="calc-field">
+            <label for="calc-group">Grupo</label>
+            <select id="calc-group"><option value="baby">Baby Basket</option><option value="benjamines">Benjamines</option><option value="formacion">Alevines a Juniors</option><option value="sub18sub21">Sub-18 y Sub-21</option><option value="mayores">Mayores</option></select>
+          </div>
+          <div class="calc-field">
+            <label for="calc-mode">Sesiones</label>
+            <select id="calc-mode"><option value="base">1 sesión/semana</option></select>
+          </div>
+          <label class="calc-check"><input type="checkbox" id="calc-pronto" checked> Aplicar descuento de pronto pago</label>
+          <div class="calc-field">
+            <label for="calc-siblings">Hermanos en el club</label>
+            <select id="calc-siblings">
+              <option value="1">1 · sin descuento</option>
+              <option value="2">2 · 20% para el segundo</option>
+              <option value="3">3 · 40% para el tercero</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-result">
+          <span class="calc-label">Mensualidad estimada</span>
+          <p class="calc-price" id="calc-price">32 € <span>/mes</span></p>
+          <p class="calc-detail" id="calc-detail">Baby Basket · 1 sesión/semana · pronto pago</p>
+          <p class="calc-total" id="calc-total">Primer mes: <strong>92 €</strong> (incluye inscripción de 60 €)</p>
+          <a class="btn btn--primary" id="calc-wa" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20informaci%C3%B3n%20sobre%20tarifas%20y%20descuentos." target="_blank" rel="noopener">Consultar por WhatsApp <span class="btn-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="discount-grid" data-reveal>
+        <article class="discount-item">
+          <span class="discount-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </span>
+          <div><h3>Pronto pago</h3><p>Pagando dentro de los primeros 7 días del mes. Desde el día 8 se aplica la tarifa plena. No aplica a tarifas por menos sesiones.</p></div>
+        </article>
+        <article class="discount-item">
+          <span class="discount-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="9" r="3.2"/><circle cx="17" cy="11" r="2.4"/><path d="M3.5 20c.6-3.4 2.7-5.2 5.5-5.2s4.9 1.8 5.5 5.2M14.5 15.2c2.6-.4 4.8 1.2 5.5 4.3"/></svg>
+          </span>
+          <div><h3>Hermanos</h3><p>20% para el segundo hermano y 40% para el tercero. Acumulable con el descuento de pronto pago.</p></div>
+        </article>
+        <article class="discount-item">
+          <span class="discount-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v6c0 4.2-2.8 7.4-7 9-4.2-1.6-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span>
+          <div><h3>Lesión o incapacidad</h3><p>Se paga el 35% de la mensualidad como cuota de sostenimiento. Desde el segundo mes se puede congelar la cuota.</p></div>
+        </article>
+        <article class="discount-item">
+          <span class="discount-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l2.2 5.4 5.8.5-4.4 3.8 1.3 5.7-4.9-3-4.9 3 1.3-5.7L4 8.9l5.8-.5L12 3z"/></svg>
+          </span>
+          <div><h3>Referidos</h3><p>Si traes a alguien y se inscribe, ganas 2 mensualidades con 80% de descuento mientras el nuevo jugador siga activo.</p></div>
+        </article>
+      </div>
+      <p class="table-note">Tarifas de muestra para esta demo. La inscripción incluye camiseta oficial. La cuota mensual no incluye desplazamientos ni material personal.</p>
+    </div>
+  </section>
+
+  <!-- ============ SEDES ============ -->
+  <section class="section section--alt" id="sedes" aria-labelledby="venues-title">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <p class="section-label"><span>06</span> Sedes</p>
+        <h2 id="venues-title">TRES CANCHAS.<br><span class="accent">UNA MISMA CASA.</span></h2>
+        <p>La sede depende de la categoría y del día. Si no sabes dónde te toca, escríbenos y te lo confirmamos.</p>
+      </div>
+      <div class="venue-grid" data-reveal>
+        <article class="venue-card">
+          <h3>Pabellón Aurora</h3>
+          <p>Av. de la Estación 24, Valdemar<br>Cancha cubierta · 2 pistas · Graderío</p>
+          <a href="contacto.html#mapa">Cómo llegar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="venue-card">
+          <h3>Cancha Norte</h3>
+          <p>Parque de la Estación, Valdemar<br>Cancha exterior · Minibasket · Iluminación</p>
+          <a href="contacto.html#mapa">Cómo llegar <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="venue-card">
+          <h3>Cancha Sur</h3>
+          <p>Colegio Valdemar, Calle del Río 8<br>Cancha cubierta · Competición · Vestuarios</p>
+          <a href="contacto.html#mapa">Cómo llegar <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section--cream" id="preguntas" aria-labelledby="faq-title">
+    <div class="container faq-grid">
+      <div data-reveal>
+        <p class="section-label"><span>07</span> Preguntas</p>
+        <h2 id="faq-title">TODO LO QUE<br><span class="accent">QUIERES SABER.</span></h2>
+        <p style="margin-top: 18px; color: var(--muted-dark); font-size: 14.5px; line-height: 1.7;">Si tu duda no está aquí, escríbenos. Respondemos personas, no bots.</p>
+        <a class="link-arrow" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20hacer%20una%20consulta." target="_blank" rel="noopener" style="margin-top: 22px;">Preguntar por WhatsApp <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="faq-list" data-reveal>
+        
+        <details class="faq-item" name="faq">
+          <summary><span>¿Cómo agendo las clases de cortesía?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Cada categoría tiene un horario específico. Escríbenos por WhatsApp con el año de nacimiento del jugador y te reservamos dos clases en el grupo que le corresponde.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Qué debo llevar a la primera clase?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Ropa deportiva cómoda, calzado adecuado, agua y, si tienes, un balón. Si no tienes balón, en el club te prestamos uno para la sesión.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Dónde son los entrenamientos?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>En el Pabellón Aurora (Av. de la Estación 24), la Cancha Norte (Parque de la Estación) y la Cancha Sur (Colegio Valdemar). La sede depende de la categoría y del día.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Cómo funciona el pago y el descuento de pronto pago?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>La tarifa de pronto pago aplica si pagas la mensualidad dentro de los primeros 7 días del mes. Desde el día 8 se aplica la tarifa plena. No aplica a tarifas por menos sesiones.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Qué pasa si entro a mitad de mes?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>La inscripción se paga completa y la mensualidad se prorratea por los días que quedan del mes.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Necesito experiencia previa?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>No. En Baby Basket y Benjamines empezamos desde cero. También hay grupos para quienes ya han jugado y quieren seguir creciendo.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Qué pasa si hay una lesión o una ausencia?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Con justificante médico, durante la lesión se paga el 35% de la mensualidad como cuota de sostenimiento. Desde el segundo mes se puede congelar. Las vacaciones o viajes no eximen del pago.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Qué pasa si llueve?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>En las canchas exteriores, si se cancela una sesión por lluvia, hacemos el máximo esfuerzo por reponerla. Al ser fuerza mayor, no siempre es posible.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Hay entrenamiento en festivos o cambios de horario?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>No hay sesión en festivos que caigan en día de entrenamiento, excepto domingos. Los cambios por competición o torneo se avisan con antelación.</p></div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary><span>¿Cuántos entrenadores hay por grupo?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Cada grupo tiene un entrenador responsable. Todo el equipo técnico comparte el mismo modelo, así que cualquier entrenador puede cubrir cualquier grupo.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CIERRE ============ -->
+  <section class="article-cta">
+    <div class="container article-cta-inner">
+      <div>
+        <h2>¿LISTO PARA<br>PROBAR?</h2>
+        <p>Dos clases de cortesía, sin compromiso. Elige categoría y te reservamos la primera.</p>
+      </div>
+      <a class="btn btn--dark" href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20agendar%20las%202%20clases%20de%20cortes%C3%ADa." target="_blank" rel="noopener">Agendar mis 2 clases <span class="btn-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  </main>
+  <footer class="site-footer">
+  <div class="container footer-top">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="index.html" aria-label="Aurora Basket Club, inicio">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="24" fill="#ff5c1a"/>
+          <g fill="none" stroke="#070a12" stroke-width="2.2">
+            <circle cx="24" cy="24" r="21"/>
+            <path d="M3 24h42M24 3v42"/>
+            <path d="M24 3c-7 6-11 13-11 21s4 15 11 21"/>
+            <path d="M24 3c7 6 11 13 11 21s-4 15-11 21"/>
+          </g>
+        </svg>
+        <span class="brand-text"><strong>AURORA</strong><small>BASKET CLUB</small></span>
+      </a>
+      <p class="footer-tagline">Baloncesto, carácter y comunidad en Valdemar desde 1987.</p>
+      <a class="footer-social" href="https://www.instagram.com/aurorabasketclub" target="_blank" rel="noopener">@aurorabasketclub <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-title">El club</p>
+      <a href="club.html">Quiénes somos</a>
+      <a href="entrenadores.html">Entrenadores</a>
+      <a href="noticias.html">Noticias</a>
+      <a href="contacto.html">Contacto</a>
+    </div>
+
+    <div class="footer-col">
+      <p class="footer-title">Clases</p>
+      <a href="clases.html">Categorías y horarios</a>
+      <a href="clases.html#tarifas">Tarifas</a>
+      <a href="clases.html#preguntas">Preguntas frecuentes</a>
+      <a href="clases.html#sedes">Sedes</a>
+    </div>
+
+    <div class="footer-col footer-col--contact">
+      <p class="footer-title">Hablemos</p>
+      <a href="https://wa.me/34600000000?text=Hola%2C%20Aurora%20Basket%20Club.%20Quiero%20informaci%C3%B3n%20sobre%20las%20clases%20y%20las%20tarifas." target="_blank" rel="noopener">WhatsApp · +34 600 000 000</a>
+      <a href="mailto:hola@aurorabasket.club">hola@aurorabasket.club</a>
+      <p>Pabellón Aurora · Av. de la Estación 24, Valdemar</p>
+      <p>L–V 17:00–21:00 · S 09:00–14:00</p>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© <span data-year>2026</span> Aurora Basket Club · Club ficticio de demostración</p>
+    <p><a href="#top">Volver arriba ↑</a></p>
+  </div>
+
+  <div class="footer-wordmark" aria-hidden="true">AURORA</div>
+</footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

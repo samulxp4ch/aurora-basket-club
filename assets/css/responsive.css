@@ -1,0 +1,296 @@
+/* =========================================================
+   AURORA BASKET CLUB — responsive.css
+   ========================================================= */
+
+.nav-cta-mobile { display: none; }
+
+@media (max-width: 1120px) {
+  .site-nav a { padding: 10px 8px; font-size: 10px; }
+  .hero-title { font-size: clamp(56px, 8vw, 100px); }
+  .hero-inner { gap: 40px; }
+  .coach-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-top { grid-template-columns: 1.4fr 0.8fr 0.8fr; }
+  .footer-col--contact { grid-column: span 3; }
+  .footer-col--contact p { max-width: none; }
+}
+
+@media (max-width: 980px) {
+  .nav-toggle { display: flex; }
+  .header-cta { display: none; }
+  .site-nav {
+    position: fixed;
+    top: calc(var(--header-h) + 10px);
+    left: 16px;
+    right: 16px;
+    z-index: 120;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px;
+    background: var(--ink-2);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+  }
+  .site-nav a {
+    padding: 14px 12px;
+    border-bottom: 1px solid var(--line);
+    font-size: 12px;
+  }
+  .site-nav a:last-of-type { border-bottom: 0; }
+  .site-nav a[aria-current="page"]::after { display: none; }
+  .nav-open .site-nav { opacity: 1; visibility: visible; transform: none; }
+  body.nav-open::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 90;
+    background: rgba(7, 10, 18, 0.68);
+    backdrop-filter: blur(3px);
+  }
+  .nav-cta-mobile {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 14px 12px;
+    border: 1px solid var(--orange);
+    border-radius: 10px;
+    background: var(--orange);
+    color: var(--ink);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .hero { min-height: auto; padding-top: 48px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .hero-panel { justify-self: start; max-width: 520px; transform: rotate(-1.5deg); }
+  .hero-stats { grid-template-columns: 1fr 1fr; }
+  .hero-stat { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+  .hero-stat:nth-child(odd) { padding-right: 20px; border-right: 1px solid var(--line); }
+  .hero-stat:nth-child(1),
+  .hero-stat:nth-child(2) { border-top: 0; }
+
+  .method-grid { grid-template-columns: 1fr; gap: 40px; }
+  .method-visual { position: static; }
+  .first-grid { grid-template-columns: 1fr; gap: 40px; }
+  .ticket { justify-self: start; }
+  .final-inner { grid-template-columns: 1fr; }
+  .final-ticket { justify-self: start; }
+  .faq-grid { grid-template-columns: 1fr; gap: 32px; }
+
+  .category-tabs { grid-template-columns: 1fr; gap: 24px; }
+  .tab-list {
+    flex-direction: row;
+    overflow-x: auto;
+    border-top: 0;
+    border-bottom: 1px solid var(--line-dark);
+    scrollbar-width: thin;
+  }
+  .tab-button {
+    flex: 0 0 auto;
+    padding: 12px 16px;
+    border-bottom: 0;
+    white-space: nowrap;
+  }
+  .tab-button[aria-selected="true"] {
+    padding-left: 16px;
+    border-left: 0;
+    border-bottom: 3px solid var(--orange);
+  }
+
+  .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+  .manifesto-grid { grid-template-columns: 1fr; gap: 32px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .stats-band { grid-template-columns: 1fr 1fr; }
+  .stats-band .stat:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .stats-band .stat:nth-child(n + 3) { border-top: 1px solid var(--line-dark); }
+
+  .coach-grid { grid-template-columns: repeat(2, 1fr); }
+  .coach-feature { grid-template-columns: 1fr; }
+  .coach-feature-mark { flex-direction: row; align-items: end; }
+  .coach-feature-mark strong { font-size: 90px; }
+
+  .news-grid { grid-template-columns: 1fr 1fr; }
+  .news-card--lead { grid-column: span 2; }
+  .quote-grid { grid-template-columns: 1fr; }
+  .related-grid { grid-template-columns: 1fr 1fr; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-col--contact { grid-column: auto; }
+  .page-num { display: none; }
+}
+
+@media (max-width: 720px) {
+  :root { --header-h: 72px; }
+  .container { padding: 0 20px; }
+  .section { padding: 80px 0; }
+  .section-head--row { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .section h2 { font-size: clamp(38px, 10vw, 60px); }
+
+  .hero-title { font-size: clamp(48px, 13vw, 84px); }
+  .hero-sub { font-size: 15px; }
+  .hero-cta .btn { width: 100%; }
+  .hero-stats { grid-template-columns: 1fr 1fr; }
+  .playbook { padding: 18px; }
+  .playbook-head { font-size: 8px; }
+  .playbook-foot { flex-wrap: wrap; }
+  .playbook-stamp { width: 60px; height: 60px; font-size: 7px; }
+
+  .ladder-row { grid-template-columns: 80px 1fr 24px; gap: 12px; }
+  .ladder-stage { display: none; }
+  .ladder-age { font-size: 22px; }
+  .ladder-name { font-size: 21px; }
+
+  .step { grid-template-columns: 40px 1fr; gap: 14px; }
+  .step-num { font-size: 26px; }
+  .ticket { padding: 26px 22px; }
+  .ticket-stamp { display: none; }
+  .final h2 { font-size: clamp(42px, 12vw, 72px); }
+  .final-cta .btn { width: 100%; }
+
+  .price-calc { grid-template-columns: 1fr; }
+  .calc-controls { border-right: 0; border-bottom: 1px solid var(--line-dark); }
+  .discount-grid { grid-template-columns: 1fr; gap: 0; }
+  .schedule-row { grid-template-columns: 1fr 1fr; gap: 4px 12px; }
+  .schedule-venue { grid-column: 1 / -1; }
+
+  .session-flow { grid-template-columns: 1fr 1fr; }
+  .session-step { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
+  .session-step:nth-child(even) { padding-left: 20px; border-left: 1px solid var(--line); }
+  .session-step:nth-child(-n + 2) { border-top: 0; }
+  .venue-grid { grid-template-columns: 1fr; }
+
+  .coach-grid { grid-template-columns: 1fr; }
+  .coach-principles { grid-template-columns: 1fr; }
+  .coach-principle { padding: 18px 0; border-left: 0; border-top: 1px solid var(--line); }
+  .coach-principle:first-child { border-top: 0; }
+  .news-grid { grid-template-columns: 1fr; }
+  .news-card--lead { grid-column: auto; }
+  .news-card--lead .news-title { font-size: 26px; }
+  .news-grid--hub .news-card--lead { grid-column: auto; }
+  .fixture-row { grid-template-columns: 90px 1fr; gap: 8px 16px; }
+  .fixture-meta { grid-column: 2; flex-direction: row; gap: 12px; }
+  .related-grid { grid-template-columns: 1fr; }
+
+  .footer-top { grid-template-columns: 1fr; gap: 32px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; padding: 20px; }
+  .footer-wordmark { font-size: 30vw; }
+
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form { padding: 24px; }
+  .finder-grid { grid-template-columns: 1fr; gap: 28px; }
+  .values-grid { grid-template-columns: 1fr; }
+
+  .table-wrap { overflow: visible; border-top: 0; }
+  .price-table { display: block; min-width: 0; }
+  .price-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .price-table tbody { display: block; }
+  .price-table tr {
+    display: block;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line-dark);
+  }
+  .price-table tbody th {
+    display: block;
+    padding: 0 0 12px;
+    border: 0;
+    text-align: left;
+  }
+  .price-table td {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 5px 0;
+    border: 0;
+    text-align: right;
+  }
+  .price-table td::before {
+    content: attr(data-label);
+    color: var(--muted-dark);
+    font-size: 9.5px;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .price-table td.is-highlight {
+    background: transparent;
+    border-top: 0;
+  }
+  .price-table td.is-highlight strong { color: var(--orange-deep); }
+  .price-table td strong { font-size: 22px; }
+  .price-option { display: inline; }
+
+  .article { padding: 48px 0 80px; }
+  .article-body p { font-size: 15px; }
+  .article-body blockquote { font-size: 22px; }
+  .page-head { padding: 56px 0 48px; }
+  .page-head h1 { font-size: clamp(44px, 12vw, 72px); }
+  .page-head > .container > p { font-size: 15px; }
+  .page-head-meta { gap: 10px 18px; }
+  .fixtures-head { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 480px) {
+  .hero-title { font-size: clamp(42px, 13vw, 64px); }
+  .hero-stats { grid-template-columns: 1fr; }
+  .hero-stat { border-right: 0 !important; border-top: 1px solid var(--line); }
+  .hero-stat:first-child { border-top: 0; }
+  .playbook-ticket strong { font-size: 28px; }
+  .playbook-stamp { display: none; }
+  .ticket-title { font-size: 38px; }
+  .section h2 { font-size: clamp(36px, 10vw, 52px); }
+  .news-title { font-size: 24px; }
+  .coach-feature-mark { padding: 24px; }
+  .coach-feature-copy { padding: 24px; }
+  .stats-band { grid-template-columns: 1fr; }
+  .stats-band .stat { padding-left: 0; border-left: 0; border-top: 1px solid var(--line-dark); }
+  .stats-band .stat:first-child { border-top: 0; }
+  .tab-panel { padding: 20px; }
+  .article-head h1 { font-size: clamp(36px, 11vw, 52px); }
+}
+
+@media (max-width: 980px) {
+  .price-board { grid-template-columns: 1fr 1fr; }
+  .price-board-item:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .price-board-item:nth-child(n + 3) { border-top: 1px solid var(--line-dark); }
+  .club-split-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 720px) {
+  .price-board { grid-template-columns: 1fr; }
+  .price-board-item { padding-left: 0; border-left: 0; border-top: 1px solid var(--line-dark); }
+  .price-board-item:first-child { border-top: 0; }
+  .club-side { width: 100%; }
+  .club-stats { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .ticker-track { animation: none; }
+  .js [data-reveal] { opacity: 1; transform: none; }
+}
